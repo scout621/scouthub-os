@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2ec27e"/>
+      <stop offset="1" stop-color="#1a7f8c"/>
+    </linearGradient>
+  </defs>
+  <!-- hexagon hub -->
+  <path d="M128 12 L228 70 L228 186 L128 244 L28 186 L28 70 Z" fill="url(#g)"/>
+  <path d="M128 36 L207 82 L207 174 L128 220 L49 174 L49 82 Z" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="4"/>
+  <!-- compass needle: the scout -->
+  <path d="M128 58 L150 128 L128 198 L106 128 Z" fill="#ffffff"/>
+  <path d="M128 58 L150 128 L106 128 Z" fill="#f6d32d"/>
+  <circle cx="128" cy="128" r="10" fill="#1a3a32"/>
+</svg>

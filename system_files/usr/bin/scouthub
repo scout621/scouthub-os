@@ -1,0 +1,6 @@
+#!/usr/bin/python3
+"""SCOUTHUB OS command. See: scouthub --help"""
+import sys
+sys.path.insert(0, "/usr/lib/scouthub")
+from scouthub.cli import main
+sys.exit(main())

@@ -1,0 +1,11 @@
+[Unit]
+Description=SCOUTHUB Rewind: save a point in time of home folders
+Documentation=man:btrfs-subvolume(8)
+ConditionPathIsDirectory=/var/home
+RequiresMountsFor=/var/home
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/scouthub rewind snapshot
+Nice=15
+IOSchedulingClass=idle

@@ -1,0 +1,6 @@
+[Unit]
+Description=SCOUTHUB: end permission leases whose time is up
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/scouthub lease expire

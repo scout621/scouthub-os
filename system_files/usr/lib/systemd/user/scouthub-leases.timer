@@ -1,0 +1,10 @@
+[Unit]
+Description=SCOUTHUB: check permission leases every minute
+
+[Timer]
+OnStartupSec=30s
+OnUnitActiveSec=1min
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target

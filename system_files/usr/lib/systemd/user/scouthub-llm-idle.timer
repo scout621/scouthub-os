@@ -1,0 +1,9 @@
+[Unit]
+Description=SCOUTHUB: check whether the language model is idle
+
+[Timer]
+OnStartupSec=2min
+OnUnitActiveSec=1min
+
+[Install]
+WantedBy=timers.target

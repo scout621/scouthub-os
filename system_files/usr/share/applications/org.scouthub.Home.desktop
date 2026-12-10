@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=SCOUTHUB Home
+GenericName=Home, Rewind, Assistant and Diagnostics
+Comment=Rewind changes, ask the offline Assistant, fix problems and control app access
+Exec=scouthub home
+Icon=user-home
+Categories=System;Utility;
+Keywords=rewind;restore;assistant;diagnostics;permissions;focus;backup;
+StartupNotify=true

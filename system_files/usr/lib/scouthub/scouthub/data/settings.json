@@ -1,0 +1,403 @@
+[
+ {
+  "title": "Diagnose a problem",
+  "kcm": "scouthub:diagnostics",
+  "technical": "SCOUTHUB Diagnostics",
+  "words": [
+   "slow",
+   "slow startup",
+   "memory",
+   "battery health",
+   "not working",
+   "no internet",
+   "internet not working",
+   "fan",
+   "hot",
+   "overheating",
+   "freezes",
+   "crash",
+   "why is my pc",
+   "diagnose",
+   "problem"
+  ]
+ },
+ {
+  "title": "Get back a file or undo a change",
+  "kcm": "scouthub:rewind",
+  "technical": "SCOUTHUB Rewind",
+  "words": [
+   "restore",
+   "undo",
+   "deleted",
+   "older version",
+   "get back",
+   "previous version",
+   "overwrote",
+   "saved over",
+   "roll back",
+   "rollback"
+  ]
+ },
+ {
+  "title": "Free up space",
+  "kcm": "scouthub:tools",
+  "technical": "SCOUTHUB Tools",
+  "words": [
+   "disk full",
+   "free space",
+   "storage",
+   "space",
+   "clean up",
+   "cleanup",
+   "duplicates",
+   "disk is full",
+   "no space",
+   "running out of space",
+   "full disk",
+   "low on space"
+  ]
+ },
+ {
+  "title": "What apps can access",
+  "kcm": "scouthub:apps",
+  "technical": "SCOUTHUB Apps (Install Receipts)",
+  "words": [
+   "what can access",
+   "app permissions",
+   "remove app",
+   "uninstall",
+   "limit memory",
+   "block internet"
+  ]
+ },
+ {
+  "title": "Make text and everything bigger",
+  "kcm": "kcm_kscreen",
+  "technical": "Display scaling",
+  "words": [
+   "bigger",
+   "larger",
+   "text size",
+   "zoom",
+   "scale",
+   "scaling",
+   "hard to read",
+   "small text",
+   "tiny"
+  ]
+ },
+ {
+  "title": "Change font size",
+  "kcm": "kcm_fonts",
+  "technical": "Fonts",
+  "words": [
+   "font",
+   "fonts",
+   "font size",
+   "typeface"
+  ]
+ },
+ {
+  "title": "Screen resolution and displays",
+  "kcm": "kcm_kscreen",
+  "technical": "Display configuration",
+  "words": [
+   "resolution",
+   "monitor",
+   "second screen",
+   "projector",
+   "display",
+   "refresh rate",
+   "rotate screen"
+  ]
+ },
+ {
+  "title": "Warmer colors at night",
+  "kcm": "kcm_nightlight",
+  "technical": "Night Light",
+  "words": [
+   "night light",
+   "blue light",
+   "warmer",
+   "eyes hurt",
+   "night colors",
+   "yellow screen"
+  ]
+ },
+ {
+  "title": "Screen brightness and power saving",
+  "kcm": "kcm_powerdevilprofilesconfig",
+  "technical": "Power Management",
+  "words": [
+   "brightness",
+   "too bright",
+   "dim",
+   "battery",
+   "power",
+   "sleep",
+   "suspend",
+   "screen turns off",
+   "lid"
+  ]
+ },
+ {
+  "title": "Dark or light look",
+  "kcm": "kcm_lookandfeel",
+  "technical": "Global Theme",
+  "words": [
+   "dark mode",
+   "light mode",
+   "theme",
+   "dark",
+   "look",
+   "appearance",
+   "colors"
+  ]
+ },
+ {
+  "title": "Wallpaper",
+  "kcm": "kcm_wallpaper",
+  "technical": "Wallpaper",
+  "words": [
+   "wallpaper",
+   "background",
+   "desktop picture"
+  ]
+ },
+ {
+  "title": "Wi-Fi and network",
+  "kcm": "kcm_networkmanagement",
+  "technical": "Connections",
+  "words": [
+   "wifi",
+   "wi-fi",
+   "wireless",
+   "network",
+   "internet",
+   "ethernet",
+   "vpn",
+   "hotspot",
+   "dns",
+   "proxy"
+  ]
+ },
+ {
+  "title": "Bluetooth devices",
+  "kcm": "kcm_bluetooth",
+  "technical": "Bluetooth",
+  "words": [
+   "bluetooth",
+   "headphones",
+   "earbuds",
+   "airpods",
+   "pair",
+   "wireless mouse",
+   "speaker"
+  ]
+ },
+ {
+  "title": "Sound, speakers and microphone",
+  "kcm": "kcm_pulseaudio",
+  "technical": "Audio",
+  "words": [
+   "sound",
+   "volume",
+   "speaker",
+   "speakers",
+   "microphone",
+   "mic",
+   "audio",
+   "headset",
+   "no sound"
+  ]
+ },
+ {
+  "title": "Printers",
+  "kcm": "kcm_printer_manager",
+  "technical": "Printers",
+  "words": [
+   "printer",
+   "print",
+   "printing",
+   "scanner"
+  ]
+ },
+ {
+  "title": "Mouse",
+  "kcm": "kcm_mouse",
+  "technical": "Mouse",
+  "words": [
+   "mouse",
+   "pointer speed",
+   "cursor",
+   "scroll direction",
+   "left handed"
+  ]
+ },
+ {
+  "title": "Touchpad",
+  "kcm": "kcm_touchpad",
+  "technical": "Touchpad",
+  "words": [
+   "touchpad",
+   "trackpad",
+   "tap to click",
+   "two finger scroll"
+  ]
+ },
+ {
+  "title": "Keyboard and layouts",
+  "kcm": "kcm_keyboard",
+  "technical": "Keyboard",
+  "words": [
+   "keyboard",
+   "layout",
+   "language keyboard",
+   "typing",
+   "key repeat",
+   "num lock"
+  ]
+ },
+ {
+  "title": "Keyboard shortcuts",
+  "kcm": "kcm_keys",
+  "technical": "Shortcuts",
+  "words": [
+   "shortcut",
+   "shortcuts",
+   "hotkey",
+   "key combination"
+  ]
+ },
+ {
+  "title": "Accessibility",
+  "kcm": "kcm_access",
+  "technical": "Accessibility",
+  "words": [
+   "accessibility",
+   "screen reader",
+   "sticky keys",
+   "visual bell",
+   "zoom screen",
+   "magnifier",
+   "blind",
+   "low vision"
+  ]
+ },
+ {
+  "title": "Language and region",
+  "kcm": "kcm_regionandlang",
+  "technical": "Region & Language",
+  "words": [
+   "language",
+   "region",
+   "currency",
+   "date format",
+   "translate system"
+  ]
+ },
+ {
+  "title": "Date and time",
+  "kcm": "kcm_clock",
+  "technical": "Date & Time",
+  "words": [
+   "date",
+   "time",
+   "clock",
+   "time zone",
+   "timezone"
+  ]
+ },
+ {
+  "title": "Users and passwords",
+  "kcm": "kcm_users",
+  "technical": "Users",
+  "words": [
+   "user",
+   "account",
+   "password",
+   "change password",
+   "add user",
+   "profile picture"
+  ]
+ },
+ {
+  "title": "Default apps",
+  "kcm": "kcm_componentchooser",
+  "technical": "Default Applications",
+  "words": [
+   "default browser",
+   "default app",
+   "open with",
+   "default email"
+  ]
+ },
+ {
+  "title": "Apps that start automatically",
+  "kcm": "kcm_autostart",
+  "technical": "Autostart",
+  "words": [
+   "startup",
+   "autostart",
+   "start automatically",
+   "login apps",
+   "slow start"
+  ]
+ },
+ {
+  "title": "Notifications and Do Not Disturb",
+  "kcm": "kcm_notifications",
+  "technical": "Notifications",
+  "words": [
+   "notifications",
+   "do not disturb",
+   "popups",
+   "alerts",
+   "interruptions",
+   "quiet"
+  ]
+ },
+ {
+  "title": "Screen lock",
+  "kcm": "kcm_screenlocker",
+  "technical": "Screen Locking",
+  "words": [
+   "lock screen",
+   "screen lock",
+   "lock",
+   "auto lock"
+  ]
+ },
+ {
+  "title": "App permissions",
+  "kcm": "kcm_flatpak",
+  "technical": "Flatpak Permissions",
+  "words": [
+   "permissions",
+   "app access",
+   "camera access",
+   "microphone access",
+   "privacy"
+  ]
+ },
+ {
+  "title": "Firewall",
+  "kcm": "kcm_firewall",
+  "technical": "Firewall",
+  "words": [
+   "firewall",
+   "ports",
+   "block connections"
+  ]
+ },
+ {
+  "title": "Search and file indexing",
+  "kcm": "kcm_baloofile",
+  "technical": "File Search",
+  "words": [
+   "indexing",
+   "file search",
+   "search settings"
+  ]
+ }
+]

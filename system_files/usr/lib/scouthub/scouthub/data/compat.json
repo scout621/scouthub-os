@@ -1,0 +1,644 @@
+[
+ {
+  "match": "google chrome",
+  "product": "Google Chrome",
+  "tier": "native",
+  "advice": "Install Google Chrome from the Software app."
+ },
+ {
+  "match": "mozilla firefox",
+  "product": "Firefox",
+  "tier": "native",
+  "advice": "Firefox is included; your bookmarks can be imported."
+ },
+ {
+  "match": "microsoft edge(?! update| webview)",
+  "product": "Microsoft Edge",
+  "tier": "native",
+  "advice": "Microsoft Edge has a Linux version in the Software app."
+ },
+ {
+  "match": "^brave",
+  "product": "Brave",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^opera",
+  "product": "Opera",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^vivaldi",
+  "product": "Vivaldi",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^zoom",
+  "product": "Zoom",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "microsoft teams",
+  "product": "Microsoft Teams",
+  "tier": "web",
+  "advice": "Use Teams in the browser (teams.microsoft.com) or install it as a web app."
+ },
+ {
+  "match": "^slack",
+  "product": "Slack",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^discord",
+  "product": "Discord",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^skype",
+  "product": "Skype",
+  "tier": "replace",
+  "advice": "Skype has been discontinued. Use Microsoft Teams in the browser instead."
+ },
+ {
+  "match": "^telegram",
+  "product": "Telegram",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^signal",
+  "product": "Signal",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "whatsapp",
+  "product": "WhatsApp",
+  "tier": "web",
+  "advice": "Use WhatsApp Web in the browser."
+ },
+ {
+  "match": "webex",
+  "product": "Cisco Webex",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "thunderbird",
+  "product": "Thunderbird",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "microsoft outlook|^outlook",
+  "product": "Microsoft Outlook",
+  "tier": "web",
+  "advice": "Use Outlook on the web, or Thunderbird for email."
+ },
+ {
+  "match": "microsoft (office|365)|microsoft word|microsoft excel|microsoft powerpoint",
+  "product": "Microsoft Office",
+  "tier": "web",
+  "advice": "Use Microsoft 365 in the browser, or LibreOffice (opens and saves Office files)."
+ },
+ {
+  "match": "libreoffice",
+  "product": "LibreOffice",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "onlyoffice",
+  "product": "ONLYOFFICE",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "adobe acrobat( reader)?|acrobat reader",
+  "product": "Adobe Acrobat Reader",
+  "tier": "replace",
+  "advice": "Okular opens, fills and signs PDFs."
+ },
+ {
+  "match": "foxit",
+  "product": "Foxit PDF Reader",
+  "tier": "replace",
+  "advice": "Okular opens, fills and signs PDFs."
+ },
+ {
+  "match": "notepad\\+\\+",
+  "product": "Notepad++",
+  "tier": "replace",
+  "advice": "Kate is a powerful text editor with similar features."
+ },
+ {
+  "match": "onenote",
+  "product": "Microsoft OneNote",
+  "tier": "web",
+  "advice": "Use OneNote in the browser."
+ },
+ {
+  "match": "evernote",
+  "product": "Evernote",
+  "tier": "web",
+  "advice": "Use Evernote in the browser."
+ },
+ {
+  "match": "^notion",
+  "product": "Notion",
+  "tier": "web",
+  "advice": "Use Notion in the browser."
+ },
+ {
+  "match": "^obsidian",
+  "product": "Obsidian",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "joplin",
+  "product": "Joplin",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "onedrive",
+  "product": "Microsoft OneDrive",
+  "tier": "web",
+  "advice": "Use OneDrive in the browser. Community sync tools exist but aren't official."
+ },
+ {
+  "match": "google drive|backup and sync from google",
+  "product": "Google Drive",
+  "tier": "web",
+  "advice": "Use Google Drive in the browser."
+ },
+ {
+  "match": "^dropbox",
+  "product": "Dropbox",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "icloud",
+  "product": "iCloud",
+  "tier": "web",
+  "advice": "Use iCloud.com in the browser."
+ },
+ {
+  "match": "nextcloud",
+  "product": "Nextcloud",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "\\bmega(sync)?\\b",
+  "product": "MEGA",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^vlc|vlc media player",
+  "product": "VLC",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^spotify",
+  "product": "Spotify",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "itunes",
+  "product": "iTunes",
+  "tier": "replace",
+  "advice": "Use Elisa or Strawberry for music, and the web for Apple Music."
+ },
+ {
+  "match": "^audacity",
+  "product": "Audacity",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^obs studio|^obs\\b",
+  "product": "OBS Studio",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^kodi",
+  "product": "Kodi",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "handbrake",
+  "product": "HandBrake",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^gimp",
+  "product": "GIMP",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^krita",
+  "product": "Krita",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^inkscape",
+  "product": "Inkscape",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^blender",
+  "product": "Blender",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "paint\\.net",
+  "product": "Paint.NET",
+  "tier": "replace",
+  "advice": "Pinta is a similar simple image editor."
+ },
+ {
+  "match": "davinci resolve",
+  "product": "DaVinci Resolve",
+  "tier": "native",
+  "advice": "DaVinci Resolve has a Linux version (download from Blackmagic)."
+ },
+ {
+  "match": "adobe photoshop",
+  "product": "Adobe Photoshop",
+  "tier": "vm",
+  "advice": "Use a Windows VM, or try GIMP or Krita."
+ },
+ {
+  "match": "adobe lightroom",
+  "product": "Adobe Lightroom",
+  "tier": "vm",
+  "advice": "Use a Windows VM, or try darktable."
+ },
+ {
+  "match": "adobe premiere",
+  "product": "Adobe Premiere Pro",
+  "tier": "vm",
+  "advice": "Use a Windows VM, or try Kdenlive or DaVinci Resolve."
+ },
+ {
+  "match": "adobe illustrator",
+  "product": "Adobe Illustrator",
+  "tier": "vm",
+  "advice": "Use a Windows VM, or try Inkscape."
+ },
+ {
+  "match": "adobe (creative cloud|after effects|indesign)",
+  "product": "Adobe Creative Cloud",
+  "tier": "vm",
+  "advice": "Adobe apps need a Windows VM."
+ },
+ {
+  "match": "affinity (photo|designer|publisher)",
+  "product": "Affinity apps",
+  "tier": "vm",
+  "advice": "Use a Windows VM, or try Krita and Inkscape."
+ },
+ {
+  "match": "autocad|autodesk",
+  "product": "Autodesk apps",
+  "tier": "vm",
+  "advice": "Use a Windows VM, or try FreeCAD."
+ },
+ {
+  "match": "sketchup",
+  "product": "SketchUp",
+  "tier": "web",
+  "advice": "Use SketchUp for Web in the browser."
+ },
+ {
+  "match": "^steam$|^steam\\b",
+  "product": "Steam",
+  "tier": "native",
+  "advice": "Steam runs most Windows games through Proton."
+ },
+ {
+  "match": "epic games launcher",
+  "product": "Epic Games Launcher",
+  "tier": "replace",
+  "advice": "Use Heroic Games Launcher to play your Epic games."
+ },
+ {
+  "match": "gog galaxy",
+  "product": "GOG Galaxy",
+  "tier": "replace",
+  "advice": "Use Heroic Games Launcher or Lutris for GOG games."
+ },
+ {
+  "match": "battle\\.net",
+  "product": "Battle.net",
+  "tier": "wine",
+  "advice": "Install it with Lutris or Bottles. Check each game's anti-cheat."
+ },
+ {
+  "match": "\\bea app\\b|^origin$",
+  "product": "EA app",
+  "tier": "wine",
+  "advice": "Works for some games through Lutris or Bottles; check each game."
+ },
+ {
+  "match": "ubisoft connect",
+  "product": "Ubisoft Connect",
+  "tier": "wine",
+  "advice": "Works for some games through Lutris or Bottles; check each game."
+ },
+ {
+  "match": "minecraft",
+  "product": "Minecraft",
+  "tier": "native",
+  "advice": "Minecraft Java Edition runs on Linux. Bedrock Edition doesn't."
+ },
+ {
+  "match": "fortnite",
+  "product": "Fortnite",
+  "tier": "blocked",
+  "advice": "Epic's anti-cheat doesn't allow Linux."
+ },
+ {
+  "match": "valorant|riot vanguard",
+  "product": "Valorant",
+  "tier": "blocked",
+  "advice": "Riot Vanguard anti-cheat doesn't allow Linux."
+ },
+ {
+  "match": "league of legends",
+  "product": "League of Legends",
+  "tier": "blocked",
+  "advice": "Riot Vanguard anti-cheat doesn't allow Linux."
+ },
+ {
+  "match": "call of duty",
+  "product": "Call of Duty (recent games)",
+  "tier": "blocked",
+  "advice": "Recent Call of Duty games' anti-cheat doesn't allow Linux. Some older single-player ones work through Steam."
+ },
+ {
+  "match": "battlefield\\s*(6|2042)",
+  "product": "Battlefield 6 / 2042",
+  "tier": "blocked",
+  "advice": "Its anti-cheat doesn't allow Linux."
+ },
+ {
+  "match": "apex legends",
+  "product": "Apex Legends",
+  "tier": "blocked",
+  "advice": "Its anti-cheat blocks Linux."
+ },
+ {
+  "match": "roblox",
+  "product": "Roblox",
+  "tier": "blocked",
+  "advice": "Roblox blocks its Windows player on Linux."
+ },
+ {
+  "match": "7-zip",
+  "product": "7-Zip",
+  "tier": "replace",
+  "advice": "Ark (built in) opens and creates 7z, zip and rar files."
+ },
+ {
+  "match": "winrar",
+  "product": "WinRAR",
+  "tier": "replace",
+  "advice": "Ark (built in) opens rar, zip and 7z files."
+ },
+ {
+  "match": "visual studio code|^vs ?code",
+  "product": "Visual Studio Code",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "microsoft visual studio(?! code)|visual studio (community|professional|enterprise)",
+  "product": "Visual Studio",
+  "tier": "vm",
+  "advice": "Use VS Code or JetBrains Rider, or a Windows VM for Windows-only projects."
+ },
+ {
+  "match": "jetbrains|intellij|pycharm|webstorm|rider",
+  "product": "JetBrains IDEs",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^git\\b|git for windows",
+  "product": "Git",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "^python \\d",
+  "product": "Python",
+  "tier": "native",
+  "advice": "Python is available in a toolbox."
+ },
+ {
+  "match": "node\\.?js",
+  "product": "Node.js",
+  "tier": "native",
+  "advice": "Available in a toolbox."
+ },
+ {
+  "match": "docker desktop",
+  "product": "Docker Desktop",
+  "tier": "native",
+  "advice": "Podman is built in and runs the same containers."
+ },
+ {
+  "match": "^putty",
+  "product": "PuTTY",
+  "tier": "replace",
+  "advice": "The built-in terminal includes SSH."
+ },
+ {
+  "match": "filezilla",
+  "product": "FileZilla",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "winscp",
+  "product": "WinSCP",
+  "tier": "replace",
+  "advice": "Dolphin connects to SFTP servers directly; FileZilla also works."
+ },
+ {
+  "match": "keepass(?!xc)",
+  "product": "KeePass",
+  "tier": "replace",
+  "advice": "KeePassXC opens the same password databases."
+ },
+ {
+  "match": "keepassxc",
+  "product": "KeePassXC",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "bitwarden",
+  "product": "Bitwarden",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "1password",
+  "product": "1Password",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "lastpass",
+  "product": "LastPass",
+  "tier": "web",
+  "advice": "Use the LastPass browser extension."
+ },
+ {
+  "match": "teamviewer",
+  "product": "TeamViewer",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "anydesk",
+  "product": "AnyDesk",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "virtualbox",
+  "product": "VirtualBox",
+  "tier": "replace",
+  "advice": "Use GNOME Boxes or virt-manager, which use the built-in KVM."
+ },
+ {
+  "match": "vmware",
+  "product": "VMware Workstation",
+  "tier": "replace",
+  "advice": "Use GNOME Boxes or virt-manager, which use the built-in KVM."
+ },
+ {
+  "match": "everything\\b.*voidtools|^everything",
+  "product": "Everything (file search)",
+  "tier": "not-needed",
+  "advice": "SCOUTHUB's search finds files by name and description."
+ },
+ {
+  "match": "powertoys",
+  "product": "PowerToys",
+  "tier": "not-needed",
+  "advice": "Most features (window snapping, color picker, launcher) are built in."
+ },
+ {
+  "match": "f\\.lux",
+  "product": "f.lux",
+  "tier": "not-needed",
+  "advice": "Night Light is built in."
+ },
+ {
+  "match": "sharex|greenshot|lightshot|snagit",
+  "product": "Screenshot tools",
+  "tier": "replace",
+  "advice": "Spectacle (built in) takes screenshots and screen recordings."
+ },
+ {
+  "match": "ccleaner",
+  "product": "CCleaner",
+  "tier": "not-needed",
+  "advice": "Use Tools, Free up space."
+ },
+ {
+  "match": "\\b(norton|mcafee|avast|avg|kaspersky|bitdefender|eset|malwarebytes|avira)\\b",
+  "product": "Antivirus",
+  "tier": "not-needed",
+  "advice": "SCOUTHUB's sandboxed apps, Safe Open and read-only system replace this."
+ },
+ {
+  "match": "hp smart",
+  "product": "HP Smart",
+  "tier": "replace",
+  "advice": "Most HP printers work automatically without a driver."
+ },
+ {
+  "match": "logitech g hub",
+  "product": "Logitech G HUB",
+  "tier": "replace",
+  "advice": "Use Piper or Solaar for Logitech mice and keyboards."
+ },
+ {
+  "match": "razer synapse",
+  "product": "Razer Synapse",
+  "tier": "replace",
+  "advice": "Use Polychromatic (OpenRazer) for Razer devices."
+ },
+ {
+  "match": "msi afterburner",
+  "product": "MSI Afterburner",
+  "tier": "replace",
+  "advice": "Use MangoHud for overlays; overclocking tools vary by graphics card."
+ },
+ {
+  "match": "garmin express",
+  "product": "Garmin Express",
+  "tier": "vm",
+  "advice": "Use a Windows VM, or Garmin Connect in the browser for most tasks."
+ },
+ {
+  "match": "quickbooks",
+  "product": "QuickBooks Desktop",
+  "tier": "vm",
+  "advice": "Use QuickBooks Online in the browser, or a Windows VM."
+ },
+ {
+  "match": "turbotax",
+  "product": "TurboTax Desktop",
+  "tier": "web",
+  "advice": "Use TurboTax Online in the browser."
+ },
+ {
+  "match": "\\bjava\\b|\\bjre\\b|\\bjdk\\b",
+  "product": "Java",
+  "tier": "native",
+  "advice": "Install Java in a toolbox or as part of the app that needs it."
+ },
+ {
+  "match": "unity hub",
+  "product": "Unity Hub",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "godot",
+  "product": "Godot",
+  "tier": "native",
+  "advice": ""
+ },
+ {
+  "match": "android studio",
+  "product": "Android Studio",
+  "tier": "native",
+  "advice": ""
+ }
+]

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SCOUTHUB Dictation
+Comment=Speak and paste the text anywhere (offline)
+Exec=scouthub dictate
+Icon=audio-input-microphone
+Categories=Utility;Accessibility;
+X-KDE-Shortcuts=Meta+H
+StartupNotify=false

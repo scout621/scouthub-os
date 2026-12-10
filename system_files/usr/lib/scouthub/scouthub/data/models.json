@@ -1,0 +1,22 @@
+[
+  {
+    "id": "essential",
+    "name": "Qwen2.5 1.5B Instruct (Q4_K_M)",
+    "tier": "Essential: 8 GB RAM, no graphics card needed",
+    "size": "1.12 GB",
+    "license": "Apache-2.0",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "kind": "llm"
+  },
+  {
+    "id": "speech",
+    "kind": "speech",
+    "name": "Whisper base (multilingual)",
+    "tier": "Dictation, about 100 languages",
+    "size": "148 MB",
+    "license": "MIT",
+    "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin",
+    "file": "ggml-base.bin"
+  }
+]

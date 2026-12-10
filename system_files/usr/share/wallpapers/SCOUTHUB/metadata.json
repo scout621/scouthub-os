@@ -1,0 +1,8 @@
+{
+    "KPlugin": {
+        "Authors": [{ "Name": "SCOUTHUB OS" }],
+        "Id": "SCOUTHUB",
+        "License": "CC-BY-SA-4.0",
+        "Name": "SCOUTHUB Pathfinder"
+    }
+}

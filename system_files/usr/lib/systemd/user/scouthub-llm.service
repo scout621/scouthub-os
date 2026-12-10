@@ -1,0 +1,9 @@
+[Unit]
+Description=SCOUTHUB Assistant local language model (only on this PC)
+ConditionPathExists=%h/.local/share/scouthub/models/model.gguf
+
+[Service]
+ExecStart=/usr/libexec/scouthub/llm-server
+Nice=10
+IOSchedulingClass=idle
+Restart=no

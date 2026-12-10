@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=SCOUTHUB Welcome
+Exec=scouthub home --first-run
+Icon=user-home
+X-KDE-autostart-phase=2
+NoDisplay=true

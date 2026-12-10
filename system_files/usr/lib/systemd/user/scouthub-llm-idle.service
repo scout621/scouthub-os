@@ -1,0 +1,6 @@
+[Unit]
+Description=SCOUTHUB: unload the language model when it isn't being used
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/scouthub model idle-check

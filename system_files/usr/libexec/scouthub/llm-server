@@ -1,0 +1,21 @@
+#!/usr/bin/python3
+"""Start llama-server for the SCOUTHUB Assistant, bound to this PC only.
+
+The Assistant's battery setting chooses how many processor cores it may use.
+"""
+import json
+import os
+from pathlib import Path
+
+home = Path.home()
+model = home / ".local/share/scouthub/models/model.gguf"
+try:
+    cfg = json.loads((home / ".config/scouthub/assistant.json").read_text())
+except (OSError, ValueError):
+    cfg = {}
+mode = cfg.get("mode", "balanced")
+cores = os.cpu_count() or 2
+threads = {"battery": min(2, cores), "balanced": max(1, cores // 2), "best": cores}.get(mode, max(1, cores // 2))
+context = {"battery": "2048", "balanced": "4096", "best": "8192"}.get(mode, "4096")
+os.execvp("llama-server", ["llama-server", "-m", str(model), "--host", "127.0.0.1", "--port", "8080",
+                           "-c", context, "-t", str(threads)])

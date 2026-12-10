@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SCOUTHUB Command Palette
+Comment=Find apps, settings, files and actions, or ask the Assistant
+Exec=scouthub palette
+Icon=system-search
+Categories=System;Utility;
+X-KDE-Shortcuts=Meta+Space
+StartupNotify=false
